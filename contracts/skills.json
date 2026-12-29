@@ -1,0 +1,514 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "skill_id": "java",
+      "name": "Java",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "javascript",
+      "name": "JavaScript",
+      "category": "language",
+      "aliases": [
+        "JS",
+        "ECMAScript",
+        "ES6"
+      ]
+    },
+    {
+      "skill_id": "typescript",
+      "name": "TypeScript",
+      "category": "language",
+      "aliases": [
+        "TS"
+      ]
+    },
+    {
+      "skill_id": "python",
+      "name": "Python",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "c",
+      "name": "C",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "cpp",
+      "name": "C++",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "csharp",
+      "name": "C#",
+      "category": "language",
+      "aliases": [
+        "C Sharp"
+      ]
+    },
+    {
+      "skill_id": "php",
+      "name": "PHP",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "ruby",
+      "name": "Ruby",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "kotlin",
+      "name": "Kotlin",
+      "category": "language",
+      "aliases": []
+    },
+    {
+      "skill_id": "go",
+      "name": "Go",
+      "category": "language",
+      "aliases": [
+        "Golang"
+      ]
+    },
+    {
+      "skill_id": "sql",
+      "name": "SQL",
+      "category": "language",
+      "aliases": [
+        "Structured Query Language"
+      ]
+    },
+    {
+      "skill_id": "html",
+      "name": "HTML",
+      "category": "frontend",
+      "aliases": [
+        "HTML5"
+      ]
+    },
+    {
+      "skill_id": "css",
+      "name": "CSS",
+      "category": "frontend",
+      "aliases": [
+        "CSS3"
+      ]
+    },
+    {
+      "skill_id": "react",
+      "name": "React",
+      "category": "frontend",
+      "aliases": [
+        "ReactJS",
+        "React.js"
+      ]
+    },
+    {
+      "skill_id": "next_js",
+      "name": "Next.js",
+      "category": "frontend",
+      "aliases": [
+        "NextJS"
+      ]
+    },
+    {
+      "skill_id": "vue",
+      "name": "Vue.js",
+      "category": "frontend",
+      "aliases": [
+        "Vue",
+        "VueJS"
+      ]
+    },
+    {
+      "skill_id": "angular",
+      "name": "Angular",
+      "category": "frontend",
+      "aliases": []
+    },
+    {
+      "skill_id": "tailwind_css",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "aliases": [
+        "TailwindCSS",
+        "Tailwind"
+      ]
+    },
+    {
+      "skill_id": "bootstrap",
+      "name": "Bootstrap",
+      "category": "frontend",
+      "aliases": []
+    },
+    {
+      "skill_id": "responsive",
+      "name": "Responsive Design",
+      "category": "frontend",
+      "aliases": [
+        "Responsive Web Design"
+      ]
+    },
+    {
+      "skill_id": "figma",
+      "name": "Figma",
+      "category": "frontend",
+      "aliases": []
+    },
+    {
+      "skill_id": "ssr",
+      "name": "Server-side rendering",
+      "category": "frontend",
+      "aliases": [
+        "SSR"
+      ]
+    },
+    {
+      "skill_id": "ssg",
+      "name": "Static site generation",
+      "category": "frontend",
+      "aliases": [
+        "SSG"
+      ]
+    },
+    {
+      "skill_id": "node_js",
+      "name": "Node.js",
+      "category": "backend",
+      "aliases": [
+        "NodeJS",
+        "Node JS"
+      ]
+    },
+    {
+      "skill_id": "express",
+      "name": "Express.js",
+      "category": "backend",
+      "aliases": [
+        "ExpressJS",
+        "Express"
+      ]
+    },
+    {
+      "skill_id": "spring",
+      "name": "Spring Framework",
+      "category": "backend",
+      "aliases": [
+        "Spring"
+      ]
+    },
+    {
+      "skill_id": "spring_boot",
+      "name": "Spring Boot",
+      "category": "backend",
+      "aliases": [
+        "SpringBoot"
+      ]
+    },
+    {
+      "skill_id": "spring_mvc",
+      "name": "Spring MVC",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "skill_id": "spring_data_jpa",
+      "name": "Spring Data JPA",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "skill_id": "fastapi",
+      "name": "FastAPI",
+      "category": "backend",
+      "aliases": [
+        "Fast API"
+      ]
+    },
+    {
+      "skill_id": "django",
+      "name": "Django",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "skill_id": "rails",
+      "name": "Ruby on Rails",
+      "category": "backend",
+      "aliases": [
+        "Rails",
+        "RoR"
+      ]
+    },
+    {
+      "skill_id": "dotnet",
+      "name": ".NET",
+      "category": "backend",
+      "aliases": [
+        "Dotnet"
+      ]
+    },
+    {
+      "skill_id": "rest_api",
+      "name": "REST API",
+      "category": "backend",
+      "aliases": [
+        "RESTful API",
+        "REST APIs"
+      ]
+    },
+    {
+      "skill_id": "graphql",
+      "name": "GraphQL",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "skill_id": "http",
+      "name": "HTTP",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "skill_id": "json",
+      "name": "JSON",
+      "category": "backend",
+      "aliases": []
+    },
+    {
+      "skill_id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "database",
+      "aliases": [
+        "Postgres"
+      ]
+    },
+    {
+      "skill_id": "mysql",
+      "name": "MySQL",
+      "category": "database",
+      "aliases": []
+    },
+    {
+      "skill_id": "sql_server",
+      "name": "SQL Server",
+      "category": "database",
+      "aliases": [
+        "MS SQL Server",
+        "MSSQL"
+      ]
+    },
+    {
+      "skill_id": "sqlite",
+      "name": "SQLite",
+      "category": "database",
+      "aliases": []
+    },
+    {
+      "skill_id": "mongodb",
+      "name": "MongoDB",
+      "category": "database",
+      "aliases": []
+    },
+    {
+      "skill_id": "redis",
+      "name": "Redis",
+      "category": "database",
+      "aliases": []
+    },
+    {
+      "skill_id": "git",
+      "name": "Git",
+      "category": "tools",
+      "aliases": []
+    },
+    {
+      "skill_id": "github",
+      "name": "GitHub",
+      "category": "tools",
+      "aliases": []
+    },
+    {
+      "skill_id": "gitlab",
+      "name": "GitLab",
+      "category": "tools",
+      "aliases": []
+    },
+    {
+      "skill_id": "docker",
+      "name": "Docker",
+      "category": "tools",
+      "aliases": []
+    },
+    {
+      "skill_id": "linux",
+      "name": "Linux",
+      "category": "tools",
+      "aliases": []
+    },
+    {
+      "skill_id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "tools",
+      "aliases": [
+        "K8s"
+      ]
+    },
+    {
+      "skill_id": "aws",
+      "name": "AWS",
+      "category": "tools",
+      "aliases": [
+        "Amazon Web Services"
+      ]
+    },
+    {
+      "skill_id": "ci_cd",
+      "name": "CI/CD",
+      "category": "tools",
+      "aliases": [
+        "CI-CD"
+      ]
+    },
+    {
+      "skill_id": "kafka",
+      "name": "Apache Kafka",
+      "category": "tools",
+      "aliases": [
+        "Kafka"
+      ]
+    },
+    {
+      "skill_id": "postman",
+      "name": "Postman",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "jira",
+      "name": "Jira",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "trello",
+      "name": "Trello",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "redmine",
+      "name": "Redmine",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "manual_testing",
+      "name": "Manual Testing",
+      "category": "qa",
+      "aliases": [
+        "Manual Test",
+        "Kiểm thử thủ công"
+      ]
+    },
+    {
+      "skill_id": "test_case",
+      "name": "Test Case",
+      "category": "qa",
+      "aliases": [
+        "Test Cases",
+        "Kịch bản kiểm thử"
+      ]
+    },
+    {
+      "skill_id": "api_testing",
+      "name": "API Testing",
+      "category": "qa",
+      "aliases": [
+        "Kiểm thử API"
+      ]
+    },
+    {
+      "skill_id": "regression_testing",
+      "name": "Regression Testing",
+      "category": "qa",
+      "aliases": [
+        "Regression Test",
+        "Kiểm thử hồi quy"
+      ]
+    },
+    {
+      "skill_id": "pytest",
+      "name": "pytest",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "junit",
+      "name": "JUnit",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "selenium",
+      "name": "Selenium",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "playwright",
+      "name": "Playwright",
+      "category": "qa",
+      "aliases": []
+    },
+    {
+      "skill_id": "oop",
+      "name": "Object-oriented programming",
+      "category": "foundation",
+      "aliases": [
+        "OOP",
+        "Lập trình hướng đối tượng"
+      ]
+    },
+    {
+      "skill_id": "data_structures",
+      "name": "Data Structures",
+      "category": "foundation",
+      "aliases": [
+        "Cấu trúc dữ liệu"
+      ]
+    },
+    {
+      "skill_id": "algorithms",
+      "name": "Algorithms",
+      "category": "foundation",
+      "aliases": [
+        "Giải thuật",
+        "Thuật toán"
+      ]
+    },
+    {
+      "skill_id": "microservices",
+      "name": "Microservices",
+      "category": "foundation",
+      "aliases": [
+        "Microservice"
+      ]
+    },
+    {
+      "skill_id": "teamwork",
+      "name": "Teamwork",
+      "category": "foundation",
+      "aliases": [
+        "Làm việc nhóm"
+      ]
+    }
+  ]
+}

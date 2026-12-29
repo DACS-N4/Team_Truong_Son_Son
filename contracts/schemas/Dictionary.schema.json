@@ -1,0 +1,62 @@
+{
+  "$defs": {
+    "Skill": {
+      "additionalProperties": false,
+      "properties": {
+        "skill_id": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Skill Id",
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "category": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Category",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        }
+      },
+      "required": [
+        "skill_id",
+        "name",
+        "category",
+        "aliases"
+      ],
+      "title": "Skill",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "minLength": 1,
+      "title": "Version",
+      "type": "string"
+    },
+    "skills": {
+      "items": {
+        "$ref": "#/$defs/Skill"
+      },
+      "minItems": 1,
+      "title": "Skills",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "skills"
+  ],
+  "title": "Dictionary",
+  "type": "object"
+}

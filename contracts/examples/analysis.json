@@ -1,0 +1,105 @@
+{
+  "cv_version_id": "cv01_v1",
+  "jd_version_id": "jd01_v1",
+  "schema_version": "1.0",
+  "analysis_id": "sample-01",
+  "dictionary_version": "1.0.0",
+  "rules_version": "1.0",
+  "required_met": 3,
+  "required_total": 4,
+  "required_coverage_pct": 75.0,
+  "experience_gap_months": 6,
+  "items": [
+    {
+      "requirement_id": "R01",
+      "kind": "required",
+      "any_of": [
+        "java",
+        "kotlin"
+      ],
+      "quote": "Có kinh nghiệm với Java hoặc Kotlin.",
+      "status": "met",
+      "reason": "Có dẫn chứng đã được ứng viên xác nhận.",
+      "evidence": [
+        {
+          "evidence_id": "E01",
+          "skill_id": "java",
+          "source": "project",
+          "quote": "Tôi dùng Java, kế thừa và đa hình để quản lý các loại sách.",
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "requirement_id": "R02",
+      "kind": "required",
+      "any_of": [
+        "spring_boot"
+      ],
+      "quote": "Đã thực hành Spring Boot.",
+      "status": "met",
+      "reason": "Có dẫn chứng đã được ứng viên xác nhận.",
+      "evidence": [
+        {
+          "evidence_id": "E03",
+          "skill_id": "spring_boot",
+          "source": "project",
+          "quote": "Tôi dùng Spring Boot để xây API REST quản lý mượn sách.",
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "requirement_id": "R03",
+      "kind": "required",
+      "any_of": [
+        "sql"
+      ],
+      "quote": "Biết viết truy vấn SQL.",
+      "status": "met",
+      "reason": "Có dẫn chứng đã được ứng viên xác nhận.",
+      "evidence": [
+        {
+          "evidence_id": "E06",
+          "skill_id": "sql",
+          "source": "project",
+          "quote": "Tôi tạo ba bảng MySQL và viết truy vấn SQL dùng JOIN.",
+          "confirmed": true
+        }
+      ]
+    },
+    {
+      "requirement_id": "R04",
+      "kind": "required",
+      "any_of": [
+        "docker"
+      ],
+      "quote": "Có thể đóng gói ứng dụng bằng Docker.",
+      "status": "unknown",
+      "reason": "Hồ sơ chưa đủ thông tin. Cần hỏi lại ứng viên.",
+      "evidence": []
+    },
+    {
+      "requirement_id": "R05",
+      "kind": "preferred",
+      "any_of": [
+        "redis"
+      ],
+      "quote": "Ưu tiên ứng viên biết Redis.",
+      "status": "unknown",
+      "reason": "Hồ sơ chưa đủ thông tin. Cần hỏi lại ứng viên.",
+      "evidence": []
+    },
+    {
+      "requirement_id": "R06",
+      "kind": "excluded",
+      "any_of": [
+        "kafka"
+      ],
+      "quote": "Không yêu cầu kinh nghiệm Kafka.",
+      "status": "excluded",
+      "reason": "JD ghi rõ không bắt buộc. Bỏ qua khi tính tỷ lệ.",
+      "evidence": []
+    }
+  ]
+}

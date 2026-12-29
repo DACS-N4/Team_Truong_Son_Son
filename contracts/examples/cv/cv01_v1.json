@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "cv_version_id": "cv01_v1",
+  "label": "CV01 · Backend Java",
+  "experience_months": 6,
+  "evidence": [
+    {
+      "evidence_id": "E01",
+      "skill_id": "java",
+      "source": "project",
+      "quote": "Tôi dùng Java, kế thừa và đa hình để quản lý các loại sách.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E02",
+      "skill_id": "oop",
+      "source": "project",
+      "quote": "Tôi dùng Java, kế thừa và đa hình để quản lý các loại sách.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E03",
+      "skill_id": "spring_boot",
+      "source": "project",
+      "quote": "Tôi dùng Spring Boot để xây API REST quản lý mượn sách.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E04",
+      "skill_id": "rest_api",
+      "source": "project",
+      "quote": "Tôi dùng Spring Boot để xây API REST quản lý mượn sách.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E05",
+      "skill_id": "mysql",
+      "source": "project",
+      "quote": "Tôi tạo ba bảng MySQL và viết truy vấn SQL dùng JOIN.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E06",
+      "skill_id": "sql",
+      "source": "project",
+      "quote": "Tôi tạo ba bảng MySQL và viết truy vấn SQL dùng JOIN.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E07",
+      "skill_id": "git",
+      "source": "project",
+      "quote": "Tôi tạo nhánh Git và gửi pull request để nhóm duyệt.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E08",
+      "skill_id": "javascript",
+      "source": "self_report",
+      "quote": "Tôi biết JavaScript cơ bản.",
+      "confirmed": false
+    }
+  ],
+  "confirmed_missing": [
+    "react",
+    "next_js"
+  ]
+}

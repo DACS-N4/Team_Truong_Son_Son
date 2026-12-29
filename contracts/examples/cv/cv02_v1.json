@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "cv_version_id": "cv02_v1",
+  "label": "CV02 · Frontend và QA",
+  "experience_months": null,
+  "evidence": [
+    {
+      "evidence_id": "E01",
+      "skill_id": "react",
+      "source": "project",
+      "quote": "Tôi làm giao diện bằng React, Next.js, JavaScript và Tailwind CSS.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E02",
+      "skill_id": "next_js",
+      "source": "project",
+      "quote": "Tôi làm giao diện bằng React, Next.js, JavaScript và Tailwind CSS.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E03",
+      "skill_id": "javascript",
+      "source": "project",
+      "quote": "Tôi làm giao diện bằng React, Next.js, JavaScript và Tailwind CSS.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E04",
+      "skill_id": "tailwind_css",
+      "source": "project",
+      "quote": "Tôi làm giao diện bằng React, Next.js, JavaScript và Tailwind CSS.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E05",
+      "skill_id": "git",
+      "source": "project",
+      "quote": "Tôi đối chiếu thiết kế Figma rồi gửi thay đổi qua Git.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E06",
+      "skill_id": "figma",
+      "source": "project",
+      "quote": "Tôi đối chiếu thiết kế Figma rồi gửi thay đổi qua Git.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E07",
+      "skill_id": "postman",
+      "source": "work",
+      "quote": "Tôi kiểm thử API bằng Postman trong đợt thực tập.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E08",
+      "skill_id": "api_testing",
+      "source": "work",
+      "quote": "Tôi kiểm thử API bằng Postman trong đợt thực tập.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E09",
+      "skill_id": "test_case",
+      "source": "work",
+      "quote": "Tôi viết test case cho trang đăng ký và báo lỗi qua Jira.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E10",
+      "skill_id": "jira",
+      "source": "work",
+      "quote": "Tôi viết test case cho trang đăng ký và báo lỗi qua Jira.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E11",
+      "skill_id": "node_js",
+      "source": "project",
+      "quote": "Tôi viết API nhỏ bằng Node.js và MySQL.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E12",
+      "skill_id": "mysql",
+      "source": "project",
+      "quote": "Tôi viết API nhỏ bằng Node.js và MySQL.",
+      "confirmed": true
+    },
+    {
+      "evidence_id": "E13",
+      "skill_id": "typescript",
+      "source": "self_report",
+      "quote": "Tôi đang tìm hiểu TypeScript.",
+      "confirmed": false
+    }
+  ],
+  "confirmed_missing": [
+    "spring_boot"
+  ]
+}

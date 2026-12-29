@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "jd_version_id": "jd03_v1",
+  "title": "Frontend Intern · Next.js",
+  "min_experience_months": null,
+  "requirements": [
+    {
+      "requirement_id": "R01",
+      "kind": "required",
+      "any_of": [
+        "react"
+      ],
+      "quote": "Đã thực hành React."
+    },
+    {
+      "requirement_id": "R02",
+      "kind": "required",
+      "any_of": [
+        "next_js"
+      ],
+      "quote": "Đã thực hành Next.js."
+    },
+    {
+      "requirement_id": "R03",
+      "kind": "required",
+      "any_of": [
+        "tailwind_css",
+        "bootstrap"
+      ],
+      "quote": "Biết Tailwind CSS hoặc Bootstrap."
+    },
+    {
+      "requirement_id": "R04",
+      "kind": "required",
+      "any_of": [
+        "git"
+      ],
+      "quote": "Biết sử dụng Git."
+    },
+    {
+      "requirement_id": "R05",
+      "kind": "preferred",
+      "any_of": [
+        "figma"
+      ],
+      "quote": "Ưu tiên ứng viên biết Figma."
+    }
+  ]
+}

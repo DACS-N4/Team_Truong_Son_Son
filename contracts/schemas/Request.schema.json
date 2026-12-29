@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "cv_version_id": {
+      "minLength": 1,
+      "title": "Cv Version Id",
+      "type": "string"
+    },
+    "jd_version_id": {
+      "minLength": 1,
+      "title": "Jd Version Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cv_version_id",
+    "jd_version_id"
+  ],
+  "title": "Request",
+  "type": "object"
+}

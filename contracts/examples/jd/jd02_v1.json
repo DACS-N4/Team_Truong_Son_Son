@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "jd_version_id": "jd02_v1",
+  "title": "Backend Developer · Web",
+  "min_experience_months": null,
+  "requirements": [
+    {
+      "requirement_id": "R01",
+      "kind": "required",
+      "any_of": [
+        "node_js",
+        "php",
+        "rails"
+      ],
+      "quote": "Biết Node.js, PHP hoặc Ruby on Rails."
+    },
+    {
+      "requirement_id": "R02",
+      "kind": "required",
+      "any_of": [
+        "mysql"
+      ],
+      "quote": "Biết thiết kế bảng MySQL."
+    },
+    {
+      "requirement_id": "R03",
+      "kind": "required",
+      "any_of": [
+        "git"
+      ],
+      "quote": "Sử dụng Git để làm việc nhóm."
+    },
+    {
+      "requirement_id": "R04",
+      "kind": "preferred",
+      "any_of": [
+        "linux"
+      ],
+      "quote": "Biết Linux là lợi thế."
+    }
+  ]
+}

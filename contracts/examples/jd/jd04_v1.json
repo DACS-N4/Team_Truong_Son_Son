@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "jd_version_id": "jd04_v1",
+  "title": "Frontend Developer · React",
+  "min_experience_months": 12,
+  "requirements": [
+    {
+      "requirement_id": "R01",
+      "kind": "required",
+      "any_of": [
+        "react"
+      ],
+      "quote": "Đã làm dự án React."
+    },
+    {
+      "requirement_id": "R02",
+      "kind": "required",
+      "any_of": [
+        "typescript"
+      ],
+      "quote": "Viết được TypeScript."
+    },
+    {
+      "requirement_id": "R03",
+      "kind": "preferred",
+      "any_of": [
+        "javascript"
+      ],
+      "quote": "Ưu tiên nền tảng JavaScript tốt."
+    }
+  ]
+}

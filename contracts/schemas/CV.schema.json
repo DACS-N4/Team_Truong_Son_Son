@@ -1,0 +1,102 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_id": {
+          "minLength": 1,
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "skill_id": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Skill Id",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "project",
+            "work",
+            "education",
+            "self_report"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "confirmed": {
+          "title": "Confirmed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "skill_id",
+        "source",
+        "quote",
+        "confirmed"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "cv_version_id": {
+      "minLength": 1,
+      "title": "Cv Version Id",
+      "type": "string"
+    },
+    "label": {
+      "minLength": 1,
+      "title": "Label",
+      "type": "string"
+    },
+    "experience_months": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Experience Months"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "confirmed_missing": {
+      "items": {
+        "pattern": "^[a-z][a-z0-9_]*$",
+        "type": "string"
+      },
+      "title": "Confirmed Missing",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "cv_version_id",
+    "label",
+    "experience_months",
+    "evidence",
+    "confirmed_missing"
+  ],
+  "title": "CV",
+  "type": "object"
+}

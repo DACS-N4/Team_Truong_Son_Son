@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "jd_version_id": "jd01_v1",
+  "title": "Backend Developer · Java",
+  "min_experience_months": 12,
+  "requirements": [
+    {
+      "requirement_id": "R01",
+      "kind": "required",
+      "any_of": [
+        "java",
+        "kotlin"
+      ],
+      "quote": "Có kinh nghiệm với Java hoặc Kotlin."
+    },
+    {
+      "requirement_id": "R02",
+      "kind": "required",
+      "any_of": [
+        "spring_boot"
+      ],
+      "quote": "Đã thực hành Spring Boot."
+    },
+    {
+      "requirement_id": "R03",
+      "kind": "required",
+      "any_of": [
+        "sql"
+      ],
+      "quote": "Biết viết truy vấn SQL."
+    },
+    {
+      "requirement_id": "R04",
+      "kind": "required",
+      "any_of": [
+        "docker"
+      ],
+      "quote": "Có thể đóng gói ứng dụng bằng Docker."
+    },
+    {
+      "requirement_id": "R05",
+      "kind": "preferred",
+      "any_of": [
+        "redis"
+      ],
+      "quote": "Ưu tiên ứng viên biết Redis."
+    },
+    {
+      "requirement_id": "R06",
+      "kind": "excluded",
+      "any_of": [
+        "kafka"
+      ],
+      "quote": "Không yêu cầu kinh nghiệm Kafka."
+    }
+  ]
+}

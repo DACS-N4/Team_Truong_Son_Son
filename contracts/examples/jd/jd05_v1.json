@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "jd_version_id": "jd05_v1",
+  "title": "QA Intern · Kiểm thử API",
+  "min_experience_months": 0,
+  "requirements": [
+    {
+      "requirement_id": "R01",
+      "kind": "required",
+      "any_of": [
+        "test_case"
+      ],
+      "quote": "Biết viết test case."
+    },
+    {
+      "requirement_id": "R02",
+      "kind": "required",
+      "any_of": [
+        "postman"
+      ],
+      "quote": "Biết sử dụng Postman."
+    },
+    {
+      "requirement_id": "R03",
+      "kind": "required",
+      "any_of": [
+        "jira",
+        "trello",
+        "redmine"
+      ],
+      "quote": "Báo lỗi trên Jira, Trello hoặc Redmine."
+    },
+    {
+      "requirement_id": "R04",
+      "kind": "preferred",
+      "any_of": [
+        "sql"
+      ],
+      "quote": "Biết SQL là điểm cộng."
+    }
+  ]
+}

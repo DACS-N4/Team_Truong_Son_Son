@@ -1,0 +1,198 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_id": {
+          "minLength": 1,
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "skill_id": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "title": "Skill Id",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "project",
+            "work",
+            "education",
+            "self_report"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "confirmed": {
+          "title": "Confirmed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "skill_id",
+        "source",
+        "quote",
+        "confirmed"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Item": {
+      "additionalProperties": false,
+      "properties": {
+        "requirement_id": {
+          "minLength": 1,
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "required",
+            "preferred",
+            "excluded"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "any_of": {
+          "items": {
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Any Of",
+          "type": "array"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "met",
+            "missing",
+            "unknown",
+            "excluded"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "requirement_id",
+        "kind",
+        "any_of",
+        "quote",
+        "status",
+        "reason",
+        "evidence"
+      ],
+      "title": "Item",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cv_version_id": {
+      "minLength": 1,
+      "title": "Cv Version Id",
+      "type": "string"
+    },
+    "jd_version_id": {
+      "minLength": 1,
+      "title": "Jd Version Id",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "analysis_id": {
+      "minLength": 1,
+      "title": "Analysis Id",
+      "type": "string"
+    },
+    "dictionary_version": {
+      "minLength": 1,
+      "title": "Dictionary Version",
+      "type": "string"
+    },
+    "rules_version": {
+      "minLength": 1,
+      "title": "Rules Version",
+      "type": "string"
+    },
+    "required_met": {
+      "title": "Required Met",
+      "type": "integer"
+    },
+    "required_total": {
+      "title": "Required Total",
+      "type": "integer"
+    },
+    "required_coverage_pct": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Required Coverage Pct"
+    },
+    "experience_gap_months": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Experience Gap Months"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/Item"
+      },
+      "title": "Items",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cv_version_id",
+    "jd_version_id",
+    "schema_version",
+    "analysis_id",
+    "dictionary_version",
+    "rules_version",
+    "required_met",
+    "required_total",
+    "required_coverage_pct",
+    "experience_gap_months",
+    "items"
+  ],
+  "title": "Analysis",
+  "type": "object"
+}
